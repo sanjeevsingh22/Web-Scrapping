@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LSC.SmartCertify.Application/1.0.0": {
+        "dependencies": {
+          "LSC.SmartCertify.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LSC.SmartCertify.Application.dll": {}
+        }
+      },
+      "LSC.SmartCertify.Domain/1.0.0": {
+        "runtime": {
+          "LSC.SmartCertify.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LSC.SmartCertify.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LSC.SmartCertify.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

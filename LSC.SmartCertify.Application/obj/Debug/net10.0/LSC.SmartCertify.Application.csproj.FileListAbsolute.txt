@@ -1,0 +1,15 @@
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\bin\Debug\net10.0\LSC.SmartCertify.Application.deps.json
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\bin\Debug\net10.0\LSC.SmartCertify.Application.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\bin\Debug\net10.0\LSC.SmartCertify.Application.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\bin\Debug\net10.0\LSC.SmartCertify.Domain.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\bin\Debug\net10.0\LSC.SmartCertify.Domain.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.csproj.AssemblyReference.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.AssemblyInfoInputs.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.AssemblyInfo.cs
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.csproj.CoreCompileInputs.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.Smar.23547949.Up2Date
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\refint\LSC.SmartCertify.Application.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\LSC.SmartCertify.Application.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Application\obj\Debug\net10.0\ref\LSC.SmartCertify.Application.dll

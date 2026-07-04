@@ -1,0 +1,17 @@
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Infrastructure.deps.json
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Infrastructure.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Infrastructure.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Application.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Domain.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Application.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\bin\Debug\net10.0\LSC.SmartCertify.Domain.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.csproj.AssemblyReference.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.AssemblyInfoInputs.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.AssemblyInfo.cs
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.csproj.CoreCompileInputs.cache
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.Smar.13A16702.Up2Date
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\refint\LSC.SmartCertify.Infrastructure.dll
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\LSC.SmartCertify.Infrastructure.pdb
+E:\SmartCityApp\LSC.SmartCertify.API\LSC.SmartCertify.Infrastructure\obj\Debug\net10.0\ref\LSC.SmartCertify.Infrastructure.dll
